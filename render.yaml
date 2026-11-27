@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dns-forwarder
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: DNS_TOKEN
+        sync: false
