@@ -186,7 +186,7 @@ function buildQuery(name, type, ecs) {
 function getToken(req, url) {
   let token = '';
 
-  if (url.pathname.startsWith('/proxy-dns/')) {
+  if (url.pathname.startsWith('/domain-dns/')) {
     const parts = url.pathname.split('/').filter(Boolean);
     token = parts[1] || '';
   }

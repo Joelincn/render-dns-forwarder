@@ -10,10 +10,10 @@ Render Web Service 版 DNS-over-HTTPS 转发。
 
 ## 接口
 
-- `POST /proxy-dns` + `Content-Type: application/dns-message`
-- `GET /proxy-dns?name=example.com&type=A&edns_client_subnet=1.2.3.0/24`
+- `POST /domain-dns` + `Content-Type: application/dns-message`
+- `GET /domain-dns?name=example.com&type=A&edns_client_subnet=1.2.3.0/24`
 - Token：
-  - 路径：`/proxy-dns/<token>`
+  - 路径：`/domain-dns/<token>`
   - 查询：`?token=<token>`
   - 请求头：`X-DNS-Token`
 
